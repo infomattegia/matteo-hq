@@ -1,5 +1,5 @@
 // Service worker: l'app si apre anche senza rete. Cambia VERSION a ogni aggiornamento dei file.
-const VERSION = 'matteo-hq-v4';
+const VERSION = 'matteo-hq-v5';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'img1.jpeg', 'img2.jpeg'];
 
 self.addEventListener('install', (e) => {
