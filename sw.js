@@ -1,6 +1,6 @@
 // Service worker: l'app si apre anche senza rete. Cambia VERSION a ogni aggiornamento dei file.
-const VERSION = 'matteo-hq-v1';
-const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon-180.png'];
+const VERSION = 'matteo-hq-v2';
+const FILES = ['./', 'index.html', 'manifest.webmanifest', 'img1.jpeg', 'img2.jpeg'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -28,3 +28,4 @@ self.addEventListener('fetch', (e) => {
       .catch(() => caches.match(req).then((r) => r || caches.match('index.html')))
   );
 });
+
